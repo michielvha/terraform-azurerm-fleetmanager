@@ -1,5 +1,8 @@
 # Fleet Manager Terraform Module Documentation
 
+> This repository is archived. The maintained [vhco-pro Azure Kubernetes Fleet Manager module](https://github.com/vhco-pro/terraform-azurerm-fleetmanager) starts at [v0.1.0](https://github.com/vhco-pro/terraform-azurerm-fleetmanager/releases/tag/v0.1.0). Existing Git tags and commits remain available here for pinned consumers.
+
+
 ## Overview
 
 The Fleet Manager module is designed for managing a fleet of Azure Kubernetes Service (AKS) clusters through Terraform. It simplifies the deployment, configuration, and update strategy of AKS clusters within Azure environments. This documentation details the module's purpose, how to include it in your Terraform workspace, and the design decisions made during its development.
